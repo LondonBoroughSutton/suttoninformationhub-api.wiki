@@ -4,7 +4,7 @@ TODO: Description of the app.
 This is a [Laravel 5.6](https://laravel.com/) application and as such, you are expected to have a good knowledge of the Laravel framework.
 
 ## Terminology
-TODO
+- **Term** - Description
 
 ## System Architecture
 - [[REST and JSON]]
