@@ -23,6 +23,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [[Queues]]
 - [[Notifications]]
 - [[Artisan Commands]]
+- [[Taxonomies]]
 
 ## Resources
 TODO
