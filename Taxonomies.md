@@ -4,8 +4,8 @@ Taxonomies are a way of categorising things. A category itself is a taxonomy. Ra
 Taxonomies can be nested under a parent taxonomy. The system prevents you from creating a top-level taxonomy (a record with no parent) and instead forces you to create a taxonomy under a predefined parent.
 
 The available parent taxonomies are:
-- `category`
-- `persona`
+- `Category`
+- `Persona`
 
 ## Categories
 These represent the categories that a service falls within.
