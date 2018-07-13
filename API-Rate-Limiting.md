@@ -1,0 +1,1 @@
+For all endpoints that require authentication (i.e. non-public endpoints), a rate limit has been implemented with 60 requests per minute.
