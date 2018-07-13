@@ -12,3 +12,6 @@ Any object caching service supported by Laravel can be used. If a custom driver 
 
 ## Queue
 Any queue service supported by Laravel can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
+
+## Search
+Any search service supported by Laravel Scout can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
