@@ -10,6 +10,8 @@ This allows for a simple and understandable database model that can easily be ma
 ## Mappings
 Below are the Open Referral resources and what tables they consist of. _If a resource is not present, then you can assume that it is not user and therefore has been omitted._
 
+> you may notice some of the database tables have columns prefixed with `o_r_`, these are columns used purely for the purpose of supporting the Open Referral API. Some tables are merged, so the database needs to maintain the ID used for the extra tables.
+
 ### `organization`
 This is a simple mapping to the `organisations` table.
 
