@@ -1,0 +1,1 @@
+This is the main API used by all 1st party applications. It implements OAuth 2.0 for authentication and can be used in the future to open up the API to 3rd party applications with grant types other than the password grant.
