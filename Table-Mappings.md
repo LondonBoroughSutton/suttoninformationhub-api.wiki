@@ -40,3 +40,6 @@ This is a simple mapping to the `regular_opening_hours` table.
 
 ### `holiday_schedule`
 This is a simple mapping to the `holiday_opening_hours` table.
+
+### `taxonomy`
+This is a simple mapping to the `taxonomies` table.
