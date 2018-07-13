@@ -1,7 +1,3 @@
-The system makes use of several queues to split out different type of tasks allowing resources to be designated to each queue worker depending on the load.
+A notification is either an SMS or email that has been sent to a user/referree.
 
-The queues are as follows:
-
-| Queue | Purpose |
-| --- | --- |
-| `notifications` | Used for all email and SMS notifications. |
+It is saved into the database to allow a paper trail to be formed as to what has been sent to who.
