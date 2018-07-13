@@ -1,7 +1,7 @@
 ## Preamble
 Taxonomies are a way of categorising things. A category itself is a taxonomy. Rather than having several layers of nested categories, it makes sense to split these out into separate taxonomies and make them core to the application.
 
-## Categories
+## Categories
 These represent the categories that a service falls within.
 
 ## Personas
