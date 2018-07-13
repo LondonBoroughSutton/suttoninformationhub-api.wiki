@@ -12,9 +12,10 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 ## System Architecture
 - [[REST and JSON]]
 - [[Database Tables]]
-- [[Open Referral]]
+- [[Open Referral API]]
   - [[Table Mappings]]
-- [[Authentication]]
+- [[Core API]]
+  - [[Authentication]]
   - [[Creating Clients]]
   - [[API Rate Limiting]]
   - [[ACL]]
