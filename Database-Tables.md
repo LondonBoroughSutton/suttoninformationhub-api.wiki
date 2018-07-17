@@ -1,6 +1,8 @@
 | Table | Description |
 | --- | --- |
 | **`audits`** | An access log of all API interactions. |
+| **`collections`** | A grouping of related taxonomies. |
+| **`collection_taxonomies`** | A pivot to link collections to taxonomies. |
 | **`files`** | The representations of all physical files stored on disk/cloud. |
 | **`locations`** | The physical locations that services operate in. |
 | **`notifications`** | A log of all communications (email and SMS) that have been sent out. |
