@@ -34,6 +34,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 
 ## Resources
 - [[Audits]]
+- [[]]
 - [[Locations]]
 - [[Notifications]]
 - [[Organisations]]
