@@ -15,7 +15,5 @@
 | **`services`** | A service offered by an organisation (e.g. `Dept Advice`). |
 | **`service_taxonomies`** | A pivot to link services with taxonomies. |
 | **`taxonomies`** | A categorisation for data (e.g. `Category` or `Persona`). |
-| **`tier_one_referrals`** | Extra data to be held on a `referrals` record. |
-| **`tier_two_referrals`** | Extra data to be held on a `referrals` record. |
 | **`user_roles`** | A pivot to link users to roles. |
 | **`users`** | A backend user of the system. |
