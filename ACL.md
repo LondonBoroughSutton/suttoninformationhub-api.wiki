@@ -25,7 +25,7 @@ To see what actions require which role, consult the API docs.
 ### Service Worker
 This is someone who works for the service and can view/update referrals for the service.
 
-### Service Admin
+### Service Admin
 This is someone who is allowed to update the service details. They are given the `Service Worker` role for the same service.
 
 ### Organisation Admin
