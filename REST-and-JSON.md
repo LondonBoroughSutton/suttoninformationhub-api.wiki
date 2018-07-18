@@ -4,7 +4,7 @@ The endpoints have been implemented using a RESTful architecture. It makes use o
 
 Safe methods (`GET`) will never alter data, whilst unsafe methods (`POST`, `PUT` and `DELETE`) will.
 
-The entire API is designed to work with JSON, and expects all input to be sent as JSON. The following headers are expected to be sent with each request:
+The entire API is designed to work with JSON, and expects all input to be sent as JSON (with exception to files). The following headers are expected to be sent with each request:
 
 ```
 Content-Type: application/json
