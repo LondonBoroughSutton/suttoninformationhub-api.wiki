@@ -19,6 +19,7 @@
 | **`search_histories`** | A log of all searches made and a count of the results returned. Used for analytics. |
 | **`services`** | A service offered by an organisation (e.g. `Debt Advice`). |
 | **`service_taxonomies`** | A pivot to link services to taxonomies. |
+| **`status_updates`** | A paper-trail of when users update the status of a referral. |
 | **`taxonomies`** | A categorisation for data (e.g. `Category` or `Persona`). |
 | **`update_requests`** | Stores the information for updating a resource. The data is used to update the resource/table(s) if the update request is accepted by an admin. |
 | **`user_roles`** | A pivot to link users to roles. |
