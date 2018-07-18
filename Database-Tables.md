@@ -9,7 +9,7 @@
 | **`notifications`** | A log of all communications (email and SMS) that have been sent out. |
 | **`organisations`** | The organisations that provide services. |
 | **`page_feedbacks`** | End-user feedback provided for pages on the frontend website. |
-| **`referrals`** | When a person is referred to a service either by themself or on behalf of. |
+| **`referrals`** | When a person is referred to a service either by themself or on behalf of. Most of the fields on this table are encrypted. |
 | **`referral_taxonomies`** | A pivot table to link referrals to taxonomies (only `Organisation` taxonomies). |
 | **`regular_opening_hours`** | The standard opening hours for a service location. |
 | **`reports`** | An internal report to provide the data stored in the database in a presentable aggregated form. This is a physical file (e.g. `PDF` or `Spreadsheet`). |
