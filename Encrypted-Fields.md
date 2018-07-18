@@ -6,12 +6,12 @@ Listed below are the tables that include encrypted columns:
 
 | Table | Encrypted Column |
 | --- | --- |
-| `referrals` | `name` |
+| **`referrals`** | `name` |
 || `email` |
 || `phone` |
 || `address` |
 || `referee_name` |
 || `referee_email` |
 || `referee_phone` |
-| `notifications` | `recipient` |
+| **`notifications`** | `recipient` |
 || `message` |
