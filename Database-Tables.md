@@ -18,6 +18,6 @@
 | **`services`** | A service offered by an organisation (e.g. `Debt Advice`). |
 | **`service_taxonomies`** | A pivot to link services to taxonomies. |
 | **`taxonomies`** | A categorisation for data (e.g. `Category` or `Persona`). |
-| **`update_request`** | Stores the information for updating a resource. The data is used to update the resource/table(s) if the update request is accepted by an admin. |
+| **`update_requests`** | Stores the information for updating a resource. The data is used to update the resource/table(s) if the update request is accepted by an admin. |
 | **`user_roles`** | A pivot to link users to roles. |
 | **`users`** | A backend user of the system. |
