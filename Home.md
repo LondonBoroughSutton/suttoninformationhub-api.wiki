@@ -31,6 +31,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [[External Services]]
 - [[Queues]]
 - [[Artisan Commands]]
+- [[Encrypted Fields]]
 
 ## Resources
 - [[Audits]]
