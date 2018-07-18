@@ -11,11 +11,13 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 
 ## Terminology
 - **CWK** - Connect Well Kingston
-- **Tier 1 / Level 1** - Connect Well Champion
-- **Tier 1.5 / Level 1.5 / SPA** - Single Point of Access
-- **Tier 2 / Level 2** - Connect Well Community Connector
+- **SW** - Service Worker
+- **SA** - Service Admin
+- **OA** - Organisation Admin
+- **GA** - Global Admin
 - **Referee / Resident** - The person who has been referred to a service (most likely a resident of RBK)
 - **Referrer** - The person who refers a referee to a service
+
 
 ## System Architecture
 - [[REST and JSON]]
