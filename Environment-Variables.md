@@ -15,7 +15,7 @@ For further information on the environment variables, consult the config files l
 | `DB_DATABASE` | String | The name of the database connection. | `[USER DETERMINED]` |
 | `DB_USERNAME` | String | The username of the database connection. | `[USER DETERMINED]` |
 | `DB_PASSWORD` | String | The password of the database connection. | `[USER DETERMINED]` |
-| `DB_CERT_PATH` | String | The path the certificate authority files. Set to `null` if you do not want to use TLS. | `[USER DETERMINED]` or `null` |
+| `DB_CERT_PATH` | String | The path of the certificate authority files. Set to `null` if you do not want to use TLS. | `[USER DETERMINED]` or `null` |
 | `CACHE_DRIVER` | String | The cache driver. | `redis` |
 | `SESSION_DRIVER` | String | The session driver. | `redis` |
 | `SESSION_LIFETIME` | Integer | The lifetime of a user's session. | `120` |
