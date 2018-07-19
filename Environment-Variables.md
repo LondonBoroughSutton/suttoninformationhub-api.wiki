@@ -20,6 +20,7 @@ For further information on the environment variables, consult the config files l
 | `SESSION_DRIVER` | String | The session driver. | `redis` |
 | `SESSION_LIFETIME` | Integer | The lifetime of a user's session. | `120` |
 | `QUEUE_DRIVER` | String | The queue driver. | `redis` |
+| `REDIS_SCHEME` | String | The scheme used to connect to the Redis server. | `tcp` or `tls` |
 | `REDIS_HOST` | String | The host of the Redis connection. | `[USER DETERMINED]` |
 | `REDIS_PASSWORD` | String | The password of the Redis connection. | `[USER DETERMINED]` |
 | `REDIS_PORT` | Integer | The port of the Redis connection. | `[USER DETERMINED]` |
