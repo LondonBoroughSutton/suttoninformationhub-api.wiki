@@ -18,7 +18,6 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - **Referee / Resident** - The person who has been referred to a service (most likely a resident of RBK)
 - **Referrer** - The person who refers a referee to a service
 
-
 ## System Architecture
 - [[REST and JSON]]
 - [[Database Tables]]
@@ -34,6 +33,12 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [[Queues]]
 - [[Artisan Commands]]
 - [[Encrypted Fields]]
+
+### External Links
+- [GOV.UK PaaS](https://docs.cloud.service.gov.uk/#gov-uk-platform-as-a-service)
+- [The Twelve-Factor App](https://12factor.net/)
+- [Open Eligibility](https://about.auntbertha.com/openeligibility)
+- [Open Referral](https://openreferral.readthedocs.io/en/latest/)
 
 ## Resources
 - [[Audits]]
