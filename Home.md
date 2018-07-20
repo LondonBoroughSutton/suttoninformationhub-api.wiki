@@ -32,12 +32,12 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
   - [[ACL]]
 
 ### Devops
+- [[Branching and Release Strategy]]
 - [[Environment Variables]]
 - [[External Services]]
 - [[Queues]]
 - [[Scheduler]]
 - [[Artisan Commands]]
-- [[Branching and Release Strategy]]
 
 ### External Links
 - [GOV.UK PaaS](https://docs.cloud.service.gov.uk/#gov-uk-platform-as-a-service)
