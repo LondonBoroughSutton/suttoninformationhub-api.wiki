@@ -35,6 +35,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [[Environment Variables]]
 - [[External Services]]
 - [[Queues]]
+- [[Scheduler]]
 - [[Artisan Commands]]
 - [[Branching and Release Strategy]]
 
