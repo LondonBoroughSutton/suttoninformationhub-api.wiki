@@ -33,7 +33,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [[Queues]]
 - [[Artisan Commands]]
 - [[Encrypted Fields]]
-- [[Branching Strategy]]
+- [[Branching and Release Strategy]]
 
 ### External Links
 - [GOV.UK PaaS](https://docs.cloud.service.gov.uk/#gov-uk-platform-as-a-service)
