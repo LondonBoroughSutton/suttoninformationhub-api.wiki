@@ -3,6 +3,17 @@ All the environment variables specified below must be present [one way or anothe
 
 For both staging and production, environment variables are set directly on the server with no need for the `.env` file.
 
+## Travis CI/Cloud Foundry
+A touch challenge has been keeping the environment variables secured in an open source project. Several steps have been taken to ensure they remain secure.
+
+On **Travis CI**, environment variables have been set under the [project settings](https://travis-ci.com/RoyalBoroughKingston/cwk-api/settings). These variables include all of the variables listed below for the purpose of performing the tests in the Travis container. That is why these variables are not hidden and shown.
+
+When Travis deploys to **Cloud Foundry**, it automatically uses the `manifest.yml` file to provide the deployment configuration. This file makes use of [variable substitution](https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html#variable-substitution) which needs to be provided by a `secrets.yml` file. The `secrets.travis.yml` file is provided, however the as this file is kept in source control, the secrets are not directly stored in this file. They are first injected with an artisan command (`cwk:set-cf-secrets`).
+
+This command will parse the YAML and look for and replace values in the format of `KEY: ${ENV_VAR}`, where `ENV_VAR` is the name of the environment variable to substitute in its place. The environment variables referenced in this file are all prefixed with `CF_` and they are also stored in the project settings on Travis.
+
+Once this command has been run, it is then that the `secrets.travis.yml` file is provided for the variable substitution of the `manifest.yml` file. The deployment has now passed the credentials to the app instance securely.
+
 ## Variables in Use
 For further information on the environment variables, consult the config files located in the `/config` directory. It is here that the environment variables are referenced.
 
