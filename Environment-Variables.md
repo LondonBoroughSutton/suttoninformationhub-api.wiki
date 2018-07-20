@@ -1,3 +1,9 @@
+## Preamble
+All the environment variables specified below must be present [one way or another](https://laravel.com/docs/5.6/configuration#environment-configuration). Laravel provides a `.env` file which will be used if present - this is currently only used for local development environments.
+
+For both staging and production, environment variables are set directly on the server with no need for the `.env` file.
+
+## Variables in Use
 For further information on the environment variables, consult the config files located in the `/config` directory. It is here that the environment variables are referenced.
 
 
