@@ -19,8 +19,10 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - **Referrer** - The person who refers a referee to a service
 
 ## System Architecture
+### API and Data
 - [[REST and JSON]]
 - [[Database Tables]]
+- [[Encrypted Fields]]
 - [[Open Referral API]]
   - [[Table Mappings]]
 - [[Core API]]
@@ -28,11 +30,12 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
   - [[Creating Clients]]
   - [[API Rate Limiting]]
   - [[ACL]]
+
+### Devops
 - [[Environment Variables]]
 - [[External Services]]
 - [[Queues]]
 - [[Artisan Commands]]
-- [[Encrypted Fields]]
 - [[Branching and Release Strategy]]
 
 ### External Links
@@ -40,6 +43,8 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [The Twelve-Factor App](https://12factor.net/)
 - [Open Eligibility](https://about.auntbertha.com/openeligibility)
 - [Open Referral](https://openreferral.readthedocs.io/en/latest/)
+- [Cloud Foundry](https://www.cloudfoundry.org/)
+- [Travis CI](https://travis-ci.com/RoyalBoroughKingston/cwk-api)
 
 ## Resources
 - [[Audits]]
