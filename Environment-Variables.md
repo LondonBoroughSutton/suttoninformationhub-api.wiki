@@ -10,11 +10,18 @@ A tough challenge has been keeping the environment variables secured in an open 
 
 On **Travis CI**, environment variables have been set under the [project settings](https://travis-ci.com/RoyalBoroughKingston/cwk-api/settings). These variables include all of the variables listed below for the purpose of performing the tests in the Travis container. That is why these variables have not been hidden and remain exposed (useful for debugging failed builds).
 
-When Travis deploys to **Cloud Foundry**, it automatically uses the `manifest.yml` file to provide the deployment configuration. This file makes use of [variable substitution](https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html#variable-substitution) which needs to be provided by a `secrets.yml` file. The `secrets.travis.yml` file is provided instead, however as this file is kept in source control, the secrets are not directly stored in this file. They are first injected with an artisan command (`cwk:set-cf-secrets`).
+When Travis deploys to **Cloud Foundry**, it automatically uses the `manifest.yml` file to provide the deployment configuration. This file makes use of [variable substitution](https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html#variable-substitution) which needs to be provided by a `secrets.yml` file (this allows for different configurations depending on the environment). The `secrets.travis.yml` file is provided instead, however as this file is kept in source control, the credentials are not directly stored in this file. They are first injected with an artisan command (`cwk:set-cf-secrets`).
+
+> An example of a credential that needs to be passed in this file is the `APP_KEY`, as this must remain the same across all app instances (`api`, `scheduler` and `queue-worker`). For credentials such as the database password, these are dynamically provided by Cloud Foundry and are different to each instance. These are instead set by the `Cloud Foundry Service Provider`.
 
 This command will parse the YAML and look for and replace values in the format of `KEY: ${ENV_VAR}`, where `ENV_VAR` is the name of the environment variable to substitute in its place. The environment variables referenced in this file are all prefixed with `CF_` and they are also stored in the project settings on Travis.
 
 Once this command has been run, it is then that the `secrets.travis.yml` file is provided for the variable substitution of the `manifest.yml` file. The deployment has now passed the credentials to the app instance securely.
+
+### Cloud Foundry Service Credentials
+Cloud Foundry provides the credentials to services (e.g. Database, Redis, etc.) dynamically to each instance of the app. For this reason it is impossible to provide the credentials at the stage of deployment, instead the custom `Cloud Foundry Service Provider` checks if the provided `VCAP_SERVICES` environment variable is present (indicating that the app is running in a Cloud foundry instance), and then parses the JSON contained to retrieve the credentials.
+
+The corresponding Laravel config values are then set. Since the config is cached upon deployment, this process should only happen once - when the instance is first deployed.
 
 ## Variables in Use
 For further information on the environment variables, consult the config files located in the `/config` directory. It is here that the environment variables are referenced.
