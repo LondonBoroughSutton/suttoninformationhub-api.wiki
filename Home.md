@@ -1,7 +1,7 @@
-# Connect Well Kingston
-Connect Well Kingston is a scheme run by RBK to help residents take control of their own health by connecting them with services and events in their local area.
+# Connecting Kingston
+Connecing Kingston is a scheme run by RBK to help residents take control of their own health by connecting them with services and events in their local area.
 
-The Connect Well Kingston Tool is an online website that allows residents to discover services and events in their area.
+The Connecting Kingston Tool is an online website that allows residents to discover services and events in their area.
 
 It also allows them to be referred to these services by other individuals or organisations.
 
@@ -10,7 +10,7 @@ Once a referral is made for the resident, it then lies with the service provider
 This is a [Laravel 5.6](https://laravel.com/) application and as such, you are expected to have a good knowledge of the Laravel framework.
 
 ## Terminology
-- **CWK** - Connect Well Kingston
+- **CK** - Connecting Kingston
 - **SW** - Service Worker
 - **SA** - Service Admin
 - **OA** - Organisation Admin
@@ -45,7 +45,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [Open Eligibility](https://about.auntbertha.com/openeligibility)
 - [Open Referral](https://openreferral.readthedocs.io/en/latest/)
 - [Cloud Foundry](https://www.cloudfoundry.org/)
-- [Travis CI](https://travis-ci.com/RoyalBoroughKingston/cwk-api)
+- [Travis CI](https://travis-ci.com/RoyalBoroughKingston/ck-api)
 
 ## Resources
 - [[Audits]]
