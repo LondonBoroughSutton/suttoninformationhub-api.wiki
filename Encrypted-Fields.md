@@ -9,7 +9,9 @@ Listed below are the tables that include encrypted columns:
 | **`referrals`** | `name` |
 || `email` |
 || `phone` |
-|| `address` |
+|| `other_contact` |
+|| `postcode_outward_code` |
+|| `comments` |
 || `referee_name` |
 || `referee_email` |
 || `referee_phone` |
