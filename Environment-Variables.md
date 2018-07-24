@@ -8,9 +8,9 @@ For both staging and production, environment variables are set directly on the s
 ## Travis CI/Cloud Foundry
 A tough challenge has been keeping the environment variables secured in an open source project. Several steps have been taken to ensure they remain secure.
 
-On **Travis CI**, environment variables have been set under the [project settings](https://travis-ci.com/RoyalBoroughKingston/cwk-api/settings). These variables include all of the variables listed below for the purpose of performing the tests in the Travis container. That is why these variables have not been hidden and remain exposed (useful for debugging failed builds).
+On **Travis CI**, environment variables have been set under the [project settings](https://travis-ci.com/RoyalBoroughKingston/ck-api/settings). These variables include all of the variables listed below for the purpose of performing the tests in the Travis container. That is why these variables have not been hidden and remain exposed (useful for debugging failed builds).
 
-When Travis deploys to **Cloud Foundry**, it automatically uses the `manifest.yml` file to provide the deployment configuration. This file makes use of [variable substitution](https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html#variable-substitution) which needs to be provided by a `secrets.yml` file (this allows for different configurations depending on the environment). The `secrets.travis.yml` file is provided instead, however as this file is kept in source control, the credentials are not directly stored in this file. They are first injected with an artisan command (`cwk:set-cf-secrets`).
+When Travis deploys to **Cloud Foundry**, it automatically uses the `manifest.yml` file to provide the deployment configuration. This file makes use of [variable substitution](https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html#variable-substitution) which needs to be provided by a `secrets.yml` file (this allows for different configurations depending on the environment). The `secrets.travis.yml` file is provided instead, however as this file is kept in source control, the credentials are not directly stored in this file. They are first injected with an artisan command (`ck:set-cf-secrets`).
 
 > An example of a credential that needs to be passed in this file is the `APP_KEY`, as this must remain the same across all app instances (`api`, `scheduler` and `queue-worker`). For credentials such as the database password, these are dynamically provided by Cloud Foundry and are different to each instance. These are instead set by the `Cloud Foundry Service Provider`.
 
@@ -29,7 +29,7 @@ For further information on the environment variables, consult the config files l
 
 | Name | Type | Description | Value |
 | --- | --- | --- | --- |
-| `APP_NAME` | String | The application name. | `Connect Well Kingston` |
+| `APP_NAME` | String | The application name. | `Connecting Kingston` |
 | `APP_ENV` | String | The environment the app is running in. | `local`, `testing`, `staging` or `production` |
 | `APP_KEY` | String | The application encryption key. | `[GENERATED]` |
 | `APP_DEBUG` | Boolean | If debugging information should be shown. | `true` or `false` |
