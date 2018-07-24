@@ -6,6 +6,7 @@ There is no concept of individual permissions, instead a backend user is assigne
 - `Service Admin`
 - `Organisation Admin`
 - `Global Admin`
+- `Super Admin`
 
 The action the user is intending to make will be authorised against the user's role.
 
@@ -17,7 +18,9 @@ It's important to note that the system will not check if the user is a `Organisa
 Abstracted away from the exposed API, the `Organisation Admins` will always have assigned roles making them also a `Service Worker` and `Service Admin` for every service within the organisation.
 
 ### Roles Assigned to Organisation or Services
-With exception of the `Global Admin` role, each user roles is tied to a specific organisation or service. This allows for a more fine grained ACL meaning a user can be a `Service Admin` for one service, but only a `Service Worker` for another.
+With exception of the `Global Admin` role, each user roles is tied to a specific organisation or service. This allows for a more fine grained ACL meaning a user can be a `Service Admin` for one service, but only a `Service Worker` for another. Refer to the diagram below for a visual representation:
+
+![](https://preview.ibb.co/eqGc68/Untitled_Diagram_2.png)
 
 ## Roles
 To see what actions require which role, consult the API docs.
@@ -33,3 +36,6 @@ This is someone who is allowed to update the organisation details. They are give
 
 ### Global Admin
 Someone who can manage the entire system settings. They are given the `Service Worker`, `Service Admin` and `Organisation Admin` roles for all services/organisations.
+
+### Super Admin
+TBC
