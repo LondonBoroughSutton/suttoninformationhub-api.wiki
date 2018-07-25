@@ -6,6 +6,3 @@ Taxonomies can be nested under a parent taxonomy. The system prevents you from c
 The available parent taxonomies are:
 - `Category`
 - `Organisation`
-
-## Organisation
-Different to the `organisation` table, the organisation taxonomy is used when someone is making a referral on behalf of someone else. The _referee_ must select the organisation they work for, these are not linked to the organisations offering services. The list of organisations to choose from are generated from the organisation taxonomies.
