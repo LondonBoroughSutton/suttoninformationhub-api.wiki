@@ -7,12 +7,5 @@ The available parent taxonomies are:
 - `Category`
 - `Organisation`
 
-## Categories
-These represent the categories that a service falls within. The categories conform to the [Open Eligibility](https://about.auntbertha.com/openeligibility) standards.
-
-When a service is assigned to a category that has children, it is implied the service is also assigned to all the descendants (children including, children of children, etc.). A `service_taxonomies` record is created for each descendant as well as the category.
-
-A service `MUST` belong to at least 1 or more categories.
-
 ## Organisation
 Different to the `organisation` table, the organisation taxonomy is used when someone is making a referral on behalf of someone else. The _referee_ must select the organisation they work for, these are not linked to the organisations offering services. The list of organisations to choose from are generated from the organisation taxonomies.
