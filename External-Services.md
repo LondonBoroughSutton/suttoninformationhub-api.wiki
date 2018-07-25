@@ -1,5 +1,5 @@
 ## Database
-A **MySQL** database `MUST` be used that is at least **version 5.7**, due to the use of enums and the JSON column type.
+A **MySQL** database `MUST` be used that is at least **version 5.7**, due to the use of enums and the JSON column type. Various queries performed by the app also make use of MySQL specific features/syntax.
 
 ## Email
 Any email service supported by Laravel can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
