@@ -15,7 +15,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - **SA** - Service Admin
 - **OA** - Organisation Admin
 - **GA** - Global Admin
-- **Referee / Resident** - The person who has been referred to a service (most likely a resident of RBK)
+- **Referee / Client** - The person who has been referred to a service (most likely a resident of RBK)
 - **Referrer** - The person who refers a referee to a service
 
 ## System Architecture
