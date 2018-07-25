@@ -1,5 +1,5 @@
 ## Database
-Any relational database supported by Laravel should do. The application does make use of Enums, however, so this should be taken into consideration.
+A **MySQL** database `MUST` be used that is at least **version 5.7**, due to the use of enums and the JSON column type.
 
 ## Email
 Any email service supported by Laravel can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
