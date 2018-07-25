@@ -50,6 +50,8 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 ## Resources
 - [[Audits]]
 - [[Collections]]
+  - [[Collection: Categories]]
+  - [[Collection: Personas]]
 - [[Locations]]
 - [[Notifications]]
 - [[Organisations]]
@@ -58,8 +60,11 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [[Report Schedules]]
 - [[Reports]]
 - [[Search]]
+- [[Service Locations]]
 - [[Services]]
 - [[Taxonomies]]
+  - [[Taxonomy: Categories]]
+  - [[Taxonomy: Organisations]]
 - [[Update Requests]]
 - [[Users]]
 
