@@ -32,10 +32,10 @@ This is someone who works for the service and can view/update referrals for the 
 This is someone who is allowed to update the service details. They are given the `Service Worker` role for the same service.
 
 ### Organisation Admin
-This is someone who is allowed to update the organisation details. They are given the `Service Worker` and `Service Admin` roles for all the services within the organisation.
+This is someone who is allowed to update the organisation details. They are given the `Service Worker` and `Service Admin` roles for all the services within the Organisations.
 
 ### Global Admin
-Someone who can manage the entire system settings. They are given the `Service Worker`, `Service Admin` and `Organisation Admin` roles for all services/organisations.
+Someone who is an `Organisation Admin` for all organisations by default (i.e. when a new Organisation is created, they are automatically assigned as an `Organisation Admin`). They are given the `Service Worker`, `Service Admin` and `Organisation Admin` roles for all Services/Organisations.
 
 ### Super Admin
-TBC
+Someone who can manage the entire system settings. They are given the `Global Admin`, `Service Worker`, `Service Admin` and `Organisation Admin` roles for all Services/Organisations.
