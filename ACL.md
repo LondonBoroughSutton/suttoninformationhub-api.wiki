@@ -29,7 +29,7 @@ To see what actions require which role, consult the API docs.
 This is someone who works for the service and can view/update referrals for the service. This role will be given to a SPA (Single Point of Access).
 
 ### Service Admin
-This is someone who is allowed to update the service details. They are given the `Service Worker` role for the same service.
+This is someone who is allowed to update the service details. They are given the `Service Worker` role for the same Service.
 
 ### Organisation Admin
 This is someone who is allowed to update the organisation details. They are given the `Service Worker` and `Service Admin` roles for all the services within the Organisations.
