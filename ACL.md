@@ -35,7 +35,7 @@ This is someone who is allowed to update the service details. They are given the
 This is someone who is allowed to update the organisation details. They are given the `Service Worker` and `Service Admin` roles for all the services within the Organisations.
 
 ### Global Admin
-Someone who is an `Organisation Admin` for all organisations by default (i.e. when a new Organisation is created, they are automatically assigned as an `Organisation Admin`). They are given the `Service Worker`, `Service Admin` and `Organisation Admin` roles for all Services/Organisations.
+Someone who is responsible for the day-to-day management of the platform. They are given the `Service Worker`, `Service Admin` and `Organisation Admin` roles for all Services/Organisations.
 
 ### Super Admin
-Someone who can manage the entire system settings. They are given the `Global Admin`, `Service Worker`, `Service Admin` and `Organisation Admin` roles for all Services/Organisations.
+Intended for someone who occasionally needs to manage important system settings, such as updating the set of taxonomies. They are given the `Global Admin`, `Service Worker`, `Service Admin` and `Organisation Admin` roles for all Services/Organisations.
