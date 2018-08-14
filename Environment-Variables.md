@@ -42,6 +42,7 @@ For further information on the environment variables, consult the config files l
 | `DB_DATABASE` | String | The name of the database connection. | `[USER DETERMINED]` |
 | `DB_USERNAME` | String | The username of the database connection. | `[USER DETERMINED]` |
 | `DB_PASSWORD` | String | The password of the database connection. | `[USER DETERMINED]` |
+| `GEOCODE_DRIVER` | String | The driver to use for geocoding addresses. | `stub` or `google` |
 | `GOOGLE_API_KEY` | String | The API key used for the Google Geocoding service. | `[USER DETERMINED]` |
 | `LOG_CHANNEL` | String | The channel used when writing messages to the log. | `errorlog` |
 | `MAIL_DRIVER` | String | The email driver. | `smtp` |
