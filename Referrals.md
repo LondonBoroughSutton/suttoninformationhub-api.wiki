@@ -1,0 +1,5 @@
+The actual referral that has been made by, or on behalf of a client.
+
+This includes sensitive information about the client, so all identifying information is encrypted at rest.
+
+Once a referral has been made, it cannot be modified in any way. Instead only a status update can be applied. This will also update the status of the referral.
