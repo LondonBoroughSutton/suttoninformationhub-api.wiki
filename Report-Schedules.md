@@ -1,0 +1,1 @@
+This sets up either a weekly or monthly schedule to automatically generate a report of a specific type.
