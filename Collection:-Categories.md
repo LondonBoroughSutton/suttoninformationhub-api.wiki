@@ -8,6 +8,7 @@ The three categories are:
 
 ## Meta
 The meta fields for this taxonomy are:
+
 | Field | Type | Description |
 | --- | --- | --- |
 | **`icon`** | String | The name of the icon to use for this category. |
