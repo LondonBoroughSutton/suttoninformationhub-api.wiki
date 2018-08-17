@@ -45,7 +45,6 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 
 ## Resources
 - [[Audits]]
-- [[Cached Geocode Result]]
 - [[Collections]]
   - [[Collection: Categories]]
   - [[Collection: Personas]]
