@@ -5,5 +5,6 @@ All custom commands are prefixed with `ck:<command-name>` which stands for `Conn
 | Command | Scheduled | Description |
 | --- | --- | --- |
 | `ck:create-user` | No | Creates a new global admin. |
+| `ck:decrypt-oauth-keys` | No | Decrypts the OAuth keys in the `/storage/app/oauth-keys` directory. (Needed for PaaS architecture) |
 | `ck:run-scheduler` | No | Starts an infinite loop to run the `schedule:run` command every minute. (Needed for PaaS architecture) |
 | `ck:set-cf-secrets` | No | Parses a Cloud Foundry secrets file and replaces placeholder variables with variables from the current environment. |
