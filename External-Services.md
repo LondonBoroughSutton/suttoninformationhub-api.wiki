@@ -14,10 +14,10 @@ Any object caching service supported by Laravel can be used. If a custom driver 
 Any queue service supported by Laravel can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
 
 ## Search
-Any search service supported by Laravel Scout can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
+**Elasticsearch** must be used for searching. [Laravel Scout](https://laravel.com/docs/5.6/scout) is used for synchronising the database with the search provider, however, the actual search itself uses a raw query specific to the search provider. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
 
 ## Logging
 Following the principles of [The Twelve-Factor App](https://12factor.net/), the logging output of the app will go to `stdout` or `stderr`. This will then be gathered by an external logging service by [creating a log drain service](https://docs.cloud.service.gov.uk/monitoring_apps.html#using-third-party-log-management-services).
 
 ## File Storage
-TODO
+Any file storage service supported by Laravel can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
