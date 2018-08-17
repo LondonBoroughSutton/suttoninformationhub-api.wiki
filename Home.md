@@ -12,9 +12,10 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 ## Terminology
 - **CK** - Connecting Kingston
 - **SW** - Service Worker
-- **SA** - Service Admin
+- **SeA** - Service Admin
 - **OA** - Organisation Admin
 - **GA** - Global Admin
+- **SuA** - Super Admin
 - **Referee / Client** - The person who has been referred to a service (most likely a resident of RBK)
 - **Referrer** - The person who refers a referee to a service
 
