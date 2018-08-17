@@ -58,6 +58,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [[Search]]
 - [[Service Locations]]
 - [[Services]]
+- [[Status Updates]]
 - [[Taxonomies]]
   - [[Taxonomy: Categories]]
   - [[Taxonomy: Organisations]]
