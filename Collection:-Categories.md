@@ -11,5 +11,5 @@ The meta fields for this taxonomy are:
 
 | Field | Type | Description |
 | --- | --- | --- |
-| **`icon`** | String | The name of the icon to use for this category. |
-| **`intro`** | String | A short paragraph introducing the category. |
+| **`icon`** | `string` | The name of the icon to use for this category. |
+| **`intro`** | `string` | A short paragraph introducing the category. |
