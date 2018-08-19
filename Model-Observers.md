@@ -31,3 +31,18 @@ Below are the observers for the models along with what their purposes are.
 | `deleting` | Delete the child `updateRequests ` records. |
 | |  Delete the child `serviceLocations ` records. |
 | `deleted` | Touch the related services (to synchronise with the search index). |
+
+## Organisation
+| Event | Action |
+| --- | --- |
+| `created` | Make all `Global Admins` an `Organisation Admin` for the created organisation. |
+| `updated` | Touch the related services (to synchronise with the search index). |
+| `deleting` | Delete the child `userRoles ` records. |
+| | Delete the child `updateRequests ` records. |
+| | Delete the child `services ` records. |
+
+## Referral
+| Event | Action |
+| --- | --- |
+| `creating` | Create a unique reference for the referral. |
+| `deleting` | Delete the child `statusUpdates ` records. |
