@@ -7,4 +7,4 @@ There is currently only one report types offered:
 ## Report Generation Methods
 The `\App\Models\Report` class contains the logic for generating each type of report. As the name of the report has a unique constraint on it, the name has been used to route the generation logic.
 
-The `generate()` method will look for a method called `generateReportName` where `ReportName` is the name of the report in camel case. This method should include all the logic for creating the contents of the report file.
+The `generate()` method will look for a method called `generateReportName` where `ReportName` is the name of the report in camel case. This method should include all the logic for creating the physical file containing the report.
