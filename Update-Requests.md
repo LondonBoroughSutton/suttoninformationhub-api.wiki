@@ -24,4 +24,4 @@ The model must implement the `\App\UpdateRequest\AppliesUpdateRequests` interfac
 
 The `applyUpdateRequest()` method returns a `Illuminate\Contracts\Validation\Validator` instance with the rules applied from the corresponding `UpdateRequest` class for the model. So the exact same rules are used when making the update request, and also validating it before applying.
 
-The `applyUpdateRequest()` contains the logic for applying the update request.
+The `applyUpdateRequest()` method contains the logic for applying the update request.
