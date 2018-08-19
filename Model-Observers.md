@@ -80,7 +80,7 @@ Below are the observers for the models along with what their purposes are.
 | `created` | Touch the related services (to synchronise with the search index). |
 | `deleted` | Touch the related services (to synchronise with the search index). |
 
-## Taxonomy
+## Taxonomy
 | Event | Action |
 | --- | --- |
 | `created` | Update the order for all other taxonomies with the same parent. |
