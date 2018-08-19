@@ -73,3 +73,20 @@ Below are the observers for the models along with what their purposes are.
 | | Delete the child `socialMedias` records. |
 | | Delete the child `usefulInfos` records. |
 | | Delete the child `serviceTaxonomies` records. |
+
+## ServiceTaxonomy
+| Event | Action |
+| --- | --- |
+| `created` | Touch the related services (to synchronise with the search index). |
+| `deleted` | Touch the related services (to synchronise with the search index). |
+
+## Taxonomy
+| Event | Action |
+| --- | --- |
+| `created` | Update the order for all other taxonomies with the same parent. |
+| `updating` | Update the order for all other taxonomies with the same parent. |
+| `updated` | Touch the related services (to synchronise with the search index). |
+| `deleting` | Delete the child `collectionTaxonomies` records. |
+| | Delete the child `serviceTaxonomies` records. |
+| | Delete the child `children` records. |
+| `deleted` | Update the order for all other taxonomies with the same parent. |
