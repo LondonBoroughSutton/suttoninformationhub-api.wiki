@@ -12,3 +12,22 @@ Below are the observers for the models along with what their purposes are.
 | `updated` | Touch the related services (to synchronise with the search index). |
 | `deleting` | Delete the child `collectionTaxonomies` records. |
 | `deleted` | Update the order for all other collections of the same type. |
+
+## CollectionTaxonomy
+| Event | Action |
+| --- | --- |
+| `created` | Touch the related services (to synchronise with the search index). |
+| `deleted` | Touch the related services (to synchronise with the search index). |
+
+## File
+| Event | Action |
+| --- | --- |
+| `deleted` | Remove the physical file from disk. |
+
+## Location
+| Event | Action |
+| --- | --- |
+| `updated ` | Touch the related services (to synchronise with the search index). |
+| `deleting` | Delete the child `updateRequests ` records. |
+| |  Delete the child `serviceLocations ` records. |
+| `deleted` | Touch the related services (to synchronise with the search index). |
