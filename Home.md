@@ -70,9 +70,8 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [[Update Requests]]
 - [[Users]]
 
-## User Journeys
-- [[Service Worker]]
-- [[Service Admin]]
-- [[Organisation Admin]]
-- [[Global Admin]]
-- [[Super Admin]]
+## Examples
+- [[Login]]
+- [[Search By Query]]
+- [[Search By Category]]
+- [[Create a Service]]
