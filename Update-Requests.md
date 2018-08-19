@@ -25,3 +25,11 @@ The model must implement the `\App\UpdateRequest\AppliesUpdateRequests` interfac
 The `applyUpdateRequest()` method returns a `Illuminate\Contracts\Validation\Validator` instance with the rules applied from the corresponding `UpdateRequest` class for the model. So the exact same rules are used when making the update request, and also validating it before applying.
 
 The `applyUpdateRequest()` method contains the logic for applying the update request.
+
+## Images
+Certain resources contain optional images, such as the logo for an organisation. You'll notice that there is a separate endpoint for the image, however the update request created is for the organisation itself.
+
+The `validateUpdateRequest()` and `applyUpdateRequest()` methods must therefore check the contents of the update request to see which type of update request has been provided.
+
+### Deleting Images
+Deleting images will also create an update request. This will simply request to update the image's `file_id` field to `null` (as well as delete the image from disk).
