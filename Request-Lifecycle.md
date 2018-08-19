@@ -4,7 +4,7 @@ This diagram represents a high level overview of the _standard_ request made in 
 
 <img src="https://camo.githubusercontent.com/7074dac291e397a03396f14d68ac9b1bc1edf3de/687474703a2f2f66756e6b79696d672e636f6d2f692f324b784e352e706e67" width="500px">
 
-## Required Authentication
+## Authentication
 This part of the lifecycle check if the route requested requires an authenticated user to invoke it. If the user is not authenticated, then the response will be flat out rejected and not progressed.
 
 This is achieved by the use of the `auth:api` middleware which applied to controller methods within the controller's `__constructor()`.
