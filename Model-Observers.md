@@ -46,3 +46,30 @@ Below are the observers for the models along with what their purposes are.
 | --- | --- |
 | `creating` | Create a unique reference for the referral. |
 | `deleting` | Delete the child `statusUpdates ` records. |
+
+## Report
+| Event | Action |
+| --- | --- |
+| `deleted` | Delete the associated `file` record. |
+
+## ServiceLocation
+| Event | Action |
+| --- | --- |
+| `created` | Touch the related services (to synchronise with the search index). |
+| `deleting` | Delete the child `updateRequests ` records. |
+| | Delete the child `regularOpeningHours ` records. |
+| | Delete the child `holidayOpeningHours ` records. |
+| `deleted` | Touch the related services (to synchronise with the search index). |
+
+## Service
+| Event | Action |
+| --- | --- |
+| `created` | Make all `Organisation Admins` for the service's organisation a `Service Admin` and `Service Worker` for the created service. |
+| `deleting` | Delete the child `updateRequests` records. |
+| | Delete the child `userRoles` records. |
+| | Delete the child `referrals` records. |
+| | Delete the child `serviceLocations` records. |
+| | Delete the child `serviceCriterion` records. |
+| | Delete the child `socialMedias` records. |
+| | Delete the child `usefulInfos` records. |
+| | Delete the child `serviceTaxonomies` records. |
