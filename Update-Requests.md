@@ -15,7 +15,7 @@ This is to prevent an edge case of an update request being created, a non-backwa
 
 In this case, when the user tries to approve the update request, the validation would fail, preventing the update request from being applied.
 
-## Applying The Update
+## Applying The Update Request
 As there is a single endpoint for approving an update request, regardless of the resource, the update logic has been placed within the resource model itself.
 
 The model must implement the `\App\UpdateRequest\AppliesUpdateRequests` interface which provides two methods:
