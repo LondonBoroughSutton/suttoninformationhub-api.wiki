@@ -3,8 +3,25 @@ Certain resources cannot be updated immediately. Instead, an update request must
 Only once the update request has been approved will the resource actually be updated. This is to prevent users making data entry mistakes, or accidentally updating something that they shouldn't have.
 
 ## Resources That Require Update Requests
-
 * Locations
 * Organisations
 * Service Locations
 * Services
+
+## Validation
+An update request is created whenever a user attempts to update one of the resources listed above. Validation occurs twice during the update procedure - once when the user makes the initial request, and also when the update request is approved.
+
+This is to prevent an edge case of an update request being created, a non-backwards compatible system update being applied, and then the update request being approved after. In this scenario the update request would require a different set of data.
+
+In this case, when the user tries to approve the update request, the validation would fail, preventing the update request from being applied.
+
+## Applying The Update
+As there is a single endpoint for approving an update request, regardless of the resource, the update logic has been placed within the resource model itself.
+
+The model must implement the `\App\UpdateRequest\AppliesUpdateRequests` interface which provides two methods:
+1. `validateUpdateRequest()`
+2. `applyUpdateRequest()`
+
+The `applyUpdateRequest()` method returns a `Illuminate\Contracts\Validation\Validator` instance with the rules applied from the corresponding `UpdateRequest` class for the model. So the exact same rules are used when making the update request, and also validating it before applying.
+
+The `applyUpdateRequest()` contains the logic for applying the update request.
