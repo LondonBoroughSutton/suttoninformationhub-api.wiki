@@ -1,3 +1,7 @@
+Following is a summary of all the tables that the application has, along with a short summary of what purpose it serves.
+
+**N.B. Tables created by Laravel (e.g. `migrations`) have been omitted.**
+
 | Table | Description |
 | --- | --- |
 | **`audits`** | An access log of all API interactions. |
