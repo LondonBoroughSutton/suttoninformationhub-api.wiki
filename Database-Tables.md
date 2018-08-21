@@ -2,6 +2,8 @@ Following is a summary of all the tables that the application has, along with a 
 
 **N.B. Tables created by Laravel (e.g. `migrations`) have been omitted.**
 
+[ER Diagram](https://github.com/RoyalBoroughKingston/ck-api/files/2306590/ck_erd.pdf)
+
 | Table | Description |
 | --- | --- |
 | **`audits`** | An access log of all API interactions. |
