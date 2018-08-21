@@ -1,7 +1,7 @@
-# Connecting Kingston
-Connecing Kingston is a scheme run by RBK to help residents take control of their own health by connecting them with services and events in their local area.
+# Connected Kingston
+Connected Kingston is a scheme run by RBK to help residents take control of their own health by connecting them with services and events in their local area.
 
-The Connecting Kingston Tool is an online website that allows residents to discover services and events in their area.
+The Connected Kingston Tool is an online website that allows residents to discover services and events in their area.
 
 It also allows them to be referred to these services by other individuals or organisations.
 
@@ -10,7 +10,7 @@ Once a referral is made for the resident, it then lies with the service provider
 This is a [Laravel 5.6](https://laravel.com/) application and as such, you are expected to have a good knowledge of the Laravel framework.
 
 ## Terminology
-- **CK** - Connecting Kingston
+- **CK** - Connected Kingston
 - **Client** - The person who has been referred to a service (most likely a resident of RBK)
 - **Referrer** - The person who refers a client to a service
 
