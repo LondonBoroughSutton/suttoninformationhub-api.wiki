@@ -1,5 +1,5 @@
 ## Preamble
-All custom commands are prefixed with `ck:<command-name>` which stands for `Connecting Kingston`. This way the custom commands are namespaced to avoid collisions with other packages that provide artisan commands.
+All custom commands are prefixed with `ck:<command-name>` which stands for `Connected Kingston`. This way the custom commands are namespaced to avoid collisions with other packages that provide artisan commands.
 
 ## Command List
 | Command | Scheduled | Description |
