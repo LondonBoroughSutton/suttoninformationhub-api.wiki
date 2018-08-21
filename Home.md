@@ -48,7 +48,7 @@ This is a [Laravel 5.6](https://laravel.com/) application and as such, you are e
 - [Cloud Foundry](https://www.cloudfoundry.org/)
 - [Travis CI](https://travis-ci.com/RoyalBoroughKingston/ck-api)
 
-## Resources
+## API Resources
 - [[Audits]]
 - [[Collections]]
   - [[Collection: Categories]]
