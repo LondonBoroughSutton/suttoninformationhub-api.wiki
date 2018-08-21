@@ -11,11 +11,14 @@ A query can be given with any search that will filter down services which contai
 3. Category Taxonomy
 4. Organisation Name
 
-### Search By Category (Collection)
-You can filter down the services that fall within a certain collection category by providing the name of the category in the `collection_categories` parameter.
+### Filter By Category (Collection)
+You can filter down the services that fall within a certain collection category by providing the name of the category in the `category` parameter.
 
-### Search By Persona (Collection)
-You can filter down the services that fall within a certain collection persona by providing the name of the category in the `collection_personas` parameter.
+### Filter By Persona (Collection)
+You can filter down the services that fall within a certain collection persona by providing the name of the category in the `persona` parameter.
+
+### Filter By Cost
+You can filter down services to ones that are paid or free by passing the `is_free` boolean parameter.
 
 ### Order Results
 Results will be ordered by `relevance` by default. You can also order by distance if you provide a location (latitude and longitude).
