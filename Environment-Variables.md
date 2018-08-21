@@ -32,7 +32,7 @@ For further information on the environment variables, consult the config files l
 | **`APP_DEBUG`** | `boolean` | If debugging information should be shown. | `true` or `false` |
 | **`APP_ENV`** | `string` | The environment the app is running in. | `local`, `testing`, `staging` or `production` |
 | **`APP_KEY`** | `string` | The application encryption key. | `[GENERATED]` |
-| **`APP_NAME`** | `string` | The application name. | `Connecting Kingston` |
+| **`APP_NAME`** | `string` | The application name. | `Connected Kingston` |
 | **`APP_URL`** | `string` | The URL of the application. | `[USER DETERMINED]` |
 | **`AWS_ACCESS_KEY_ID`** | `string` | The AWS S3 key ID. | `[USER DETERMINED]` |
 | **`AWS_SECRET_ACCESS_KEY`** | `string` | The AWS S3 access key. | `[USER DETERMINED]` |
