@@ -8,3 +8,4 @@ All custom commands are prefixed with `ck:<command-name>` which stands for `Conn
 | `ck:decrypt-oauth-keys` | No | Decrypts the OAuth keys in the `/storage/app/oauth-keys` directory. (Needed for PaaS architecture) |
 | `ck:run-scheduler` | No | Starts an infinite loop to run the `schedule:run` command every minute. (Needed for PaaS architecture) |
 | `ck:set-cf-secrets` | No | Parses a Cloud Foundry secrets file and replaces placeholder variables with variables from the current environment. |
+| `ck:send-notifications-for-unactioned-referrals` | Yes - Daily at 09:00 | Retrieves notifications that haven't been actioned within the last 8 working days (the number can be overridden), and sends notifications to the services to action them. |
