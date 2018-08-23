@@ -95,3 +95,4 @@ Below are the observers for the models along with what their purposes are.
 | Event | Action |
 | --- | --- |
 | `created` | Send a notification to the submitter, confirming their submission. |
+| | Send a notification to the Global Admins, notifying them of the new update request. |
