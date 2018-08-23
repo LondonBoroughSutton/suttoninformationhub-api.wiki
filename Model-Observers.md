@@ -90,3 +90,8 @@ Below are the observers for the models along with what their purposes are.
 | | Delete the child `serviceTaxonomies` records. |
 | | Delete the child `children` records. |
 | `deleted` | Update the order for all other taxonomies with the same parent. |
+
+## Update Request
+| Event | Action |
+| --- | --- |
+| `created` | Send a notification to the submitter, confirming their submission. |
