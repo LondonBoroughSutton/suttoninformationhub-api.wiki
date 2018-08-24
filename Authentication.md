@@ -3,6 +3,12 @@ Authentication for the backend users is done through OAuth 2.0 - specifically us
 
 [Laravel Passport](https://laravel.com/docs/5.6/passport#password-grant-tokens) is used to implement this. 
 
+### Token Lifetime
+| Token | Lifetime |
+| --- | --- |
+| **`access_token`** | 15 minutes |
+| **`refresh_token`** | 30 minutes |
+
 ### Request Access Token
 ```php
 $http = new GuzzleHttp\Client;
@@ -31,12 +37,6 @@ $response = $http->post('http://your-app.com/oauth/token', [
     ],
 ]);
 ```
-
-### Token Lifetime
-| Token | Lifetime |
-| --- | --- |
-| **`access_token`** | 15 minutes |
-| **`refresh_token`** | 30 minutes |
 
 ## Login Proxy
 To keep the `client_secret` secure, it is encouraged to use a proxy server to handle the OAuth 2.0 authentication. The proxy should offer 2 endpoints:
