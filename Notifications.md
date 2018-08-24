@@ -13,6 +13,8 @@ They keep track of when the notification was created, and also when it was sent,
 ## Notification Types
 Listed below are all the notifications that the system sends out, including what the notification is for, and what event triggers it.
 
+For notifications that support SMS, it will first check if the recipient has an available email address and prefer that. It is only when a phone number has been provided without an email address that an SMS will be sent.
+
 | Triggering Event | Sent To | Email | SMS | Summary |
 | --- | --- | :---: | :---: | --- |
 | **Referral Created** | Client | ✅| ✅ | Details of the service they’ve referred to. |
