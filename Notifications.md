@@ -15,20 +15,67 @@ Listed below are all the notifications that the system sends out, including what
 
 For notifications that support SMS, it will first check if the recipient has an available email address and prefer that. It is only when a phone number has been provided without an email address that an SMS will be sent.
 
-| Triggering Event | Sent To | Email | SMS | Summary |
-| --- | --- | :---: | :---: | --- |
-| **Referral Created** | Client | ✅| ✅ | Details of the service they’ve referred to. |
-| | Referee | ✅| ✅| Details of the service they’ve referred the client to. |
-| | Service Contact | ✅| ❌ | Details of the referral that has been made to the service. |
-| Referral Unactioned | Service Contact | ✅| ❌ | Prompt to action the referral and make it as either `completed` or `incompleted`. Triggered after 8 working days from referral creation. |
-| **Referral Completed** | Client | ✅| ✅ | Advises that referral completed. |
-| | Referee | ✅| ✅ | Advises that referral completed. |
-| **Referral Inompleted** | Client | ✅| ✅ | Advises that referral incompleted. |
-| | Referee | ✅| ✅ | Advises that referral incompleted. |
-| **Page Feedback Received** | Global Admin Team | ✅| ❌ | Sends the page feedback. |
-| **Update Request Created** | Submitting User | ✅| ❌ | Advises that the request has been received, and needs to be reviewed. |
-| | Global Admin Team | ✅| ❌ | Informs of the request that needs to be reviewed and either accepted or rejected. |
-| **Update Request Accepted** | Submitting User | ✅| ❌ | Advises that the update request has been accepted. |
-| **Update Request Rejected** | Submitting User | ✅| ❌ | Advises that the update request has been rejected. |
-| **User Created** | Created User | ✅| ❌ | Advises them that an account has been created for them. |
-| **User Updated** | Updated User | ✅| ❌ | Advises them that their roles have been updated (only if the roles have been updated).
+### Referral Created
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Client | ✅| ✅ | Details of the service they’ve referred to. |
+| Referee | ✅| ✅| Details of the service they’ve referred the client to. |
+| Service Contact | ✅| ❌ | Details of the referral that has been made to the service. |
+
+### Referral Unactioned
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Service Contact | ✅| ❌ | Prompt to action the referral and make it as either `completed` or `incompleted`. Triggered after 8 working days from referral creation. |
+
+### Referral Completed
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Client | ✅| ✅ | Advises that referral completed. |
+| Referee | ✅| ✅ | Advises that referral completed. |
+
+### Referral Incompleted
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Client | ✅| ✅ | Advises that referral incompleted. |
+| Referee | ✅| ✅ | Advises that referral incompleted. |
+
+### Page Feedback Received
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Global Admin Team | ✅| ❌ | Sends the page feedback. |
+
+### Update Request Created
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Submitting User | ✅| ❌ | Advises that the request has been received, and needs to be reviewed. |
+| Global Admin Team | ✅| ❌ | Informs of the request that needs to be reviewed and either accepted or rejected. |
+
+### Update Request Accepted
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Submitting User | ✅| ❌ | Advises that the update request has been accepted. |
+
+### Update Request Rejected
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Submitting User | ✅| ❌ | Advises that the update request has been rejected. |
+
+### User Created
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Created User | ✅| ❌ | Advises them that an account has been created for them. |
+
+### User Updated
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Updated User | ✅| ❌ | Advises them that their roles have been updated (only if the roles have been updated).
