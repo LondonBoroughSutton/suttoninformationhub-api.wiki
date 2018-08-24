@@ -14,19 +14,19 @@ They keep track of when the notification was created, and also when it was sent,
 Listed below are all the notifications that the system sends out, including what the notification is for, and what event triggers it.
 
 | Triggering Event | Sent To | Email | SMS | Summary |
-| --- | --- | --- | --- | --- |
-| Referral Created | Client | ✅| ✅ | Details of the service they’ve referred to. |
+| --- | --- | :---: | :---: | --- |
+| **Referral Created** | Client | ✅| ✅ | Details of the service they’ve referred to. |
 | | Referee | ✅| ✅| Details of the service they’ve referred the client to. |
 | | Service Contact | ✅| ❌ | Details of the referral that has been made to the service. |
 | Referral Unactioned | Service Contact | ✅| ❌ | Prompt to action the referral and make it as either `completed` or `incompleted`. Triggered after 8 working days from referral creation. |
-| Referral Completed | Client | ✅| ✅ | Advises that referral completed. |
+| **Referral Completed** | Client | ✅| ✅ | Advises that referral completed. |
 | | Referee | ✅| ✅ | Advises that referral completed. |
-| Referral Inompleted | Client | ✅| ✅ | Advises that referral incompleted. |
+| **Referral Inompleted** | Client | ✅| ✅ | Advises that referral incompleted. |
 | | Referee | ✅| ✅ | Advises that referral incompleted. |
-| Page Feedback Received | Global Admin Team | ✅| ❌ | Sends the page feedback. |
-| Update Request Created | Submitting User | ✅| ❌ | Advises that the request has been received, and needs to be reviewed. |
+| **Page Feedback Received** | Global Admin Team | ✅| ❌ | Sends the page feedback. |
+| **Update Request Created** | Submitting User | ✅| ❌ | Advises that the request has been received, and needs to be reviewed. |
 | | Global Admin Team | ✅| ❌ | Informs of the request that needs to be reviewed and either accepted or rejected. |
-| Update Request Accepted | Submitting User | ✅| ❌ | Advises that the update request has been accepted. |
-| Update Request Rejected | Submitting User | ✅| ❌ | Advises that the update request has been rejected. |
-| User Created | Created User | ✅| ❌ | Advises them that an account has been created for them. |
-| User Updated | Updated User | ✅| ❌ | Advises them that their roles have been updated (only if the roles have been updated).
+| **Update Request Accepted** | Submitting User | ✅| ❌ | Advises that the update request has been accepted. |
+| **Update Request Rejected** | Submitting User | ✅| ❌ | Advises that the update request has been rejected. |
+| **User Created** | Created User | ✅| ❌ | Advises them that an account has been created for them. |
+| **User Updated** | Updated User | ✅| ❌ | Advises them that their roles have been updated (only if the roles have been updated).
