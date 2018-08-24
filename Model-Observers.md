@@ -35,6 +35,7 @@ Below are the observers for the models along with what their purposes are.
 ## Organisation
 | Event | Action |
 | --- | --- |
+| `creating` | Generate a unique slug. |
 | `created` | Make all `Global Admins` an `Organisation Admin` for the created organisation. |
 | `updated` | Touch the related services (to synchronise with the search index). |
 | `deleting` | Delete the child `userRoles ` records. |
