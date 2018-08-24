@@ -2,7 +2,7 @@ Following is a summary of all the tables that the application has, along with a 
 
 **N.B. Tables created by Laravel (e.g. `migrations`) have been omitted.**
 
-[ER Diagram](https://github.com/RoyalBoroughKingston/ck-api/files/2306590/ck_erd.pdf)
+The latest version of the ERD can be [viewed here](https://github.com/RoyalBoroughKingston/ck-api/files/2317941/Untitled.pdf).
 
 | Table | Description |
 | --- | --- |
