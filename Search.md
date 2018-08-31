@@ -21,7 +21,7 @@ You can filter down the services that fall within a certain collection persona b
 You can filter down services to ones that are paid or free by passing the `is_free` boolean parameter.
 
 ### Order Results
-Results will be ordered by `relevance` by default. You can also order by distance if you provide a location (latitude and longitude).
+Results will be ordered by `relevance` by default. You can also order by `distance` if you provide a location (latitude and longitude).
 
 ## Search Lifecycle
 All the heavy work of the search is done through the search service, which is Elasticsearch by default. The search service will perform the search, pagination and ordering by itself. It will then return the service ID's as the results.
