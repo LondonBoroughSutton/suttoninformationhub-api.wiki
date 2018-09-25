@@ -6,7 +6,7 @@ The queues are as follows:
 
 | Queue | Purpose |
 | --- | --- |
-| `default` | The default queue used for miscellaneous tasks. "
+| `default` | The default queue used for miscellaneous tasks. |
 | `notifications` | Used for all email and SMS notifications. |
 | `search` | Used to index models with the search provider. |
 
