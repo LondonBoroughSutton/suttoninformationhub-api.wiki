@@ -40,9 +40,10 @@ For further information on the environment variables, consult the config files l
 | **`APP_NAME`** | `string` | The application name. | `Connected Kingston` |
 | **`APP_URL`** | `string` | The URL of the application. | `[USER DETERMINED]` |
 | **`AWS_ACCESS_KEY_ID`** | `string` | The AWS S3 key ID. | `[USER DETERMINED]` |
-| **`AWS_SECRET_ACCESS_KEY`** | `string` | The AWS S3 access key. | `[USER DETERMINED]` |
-| **`AWS_DEFAULT_REGION`** | `string` | The AWS S3 region. | `[USER DETERMINED]` |
 | **`AWS_BUCKET`** | `string` | The AWS S3 bucket. | `[USER DETERMINED]` |
+| **`AWS_DEFAULT_REGION`** | `string` | The AWS S3 region. | `[USER DETERMINED]` |
+| **`AWS_SECRET_ACCESS_KEY`** | `string` | The AWS S3 access key. | `[USER DETERMINED]` |
+| **`BACKEND_URI`** | `string` | The URI of the backend application. | `https://admin.connectedkingston.uk` |
 | **`CACHE_DRIVER`** | `string` | The cache driver. | `redis` |
 | **`DB_CERT_PATH`** | `string` | The path of the certificate authority files. Set to `null` if you do not want to use TLS. | `[USER DETERMINED]` or `null` |
 | **`DB_CONNECTION`** | `string` | The default database connection to use. | `mysql` |
@@ -51,20 +52,26 @@ For further information on the environment variables, consult the config files l
 | **`DB_DATABASE`** | `string` | The name of the database connection. | `[USER DETERMINED]` |
 | **`DB_USERNAME`** | `string` | The username of the database connection. | `[USER DETERMINED]` |
 | **`DB_PASSWORD`** | `string` | The password of the database connection. | `[USER DETERMINED]` |
+| **`EMAIL_DRIVER`** | `string` | The email driver to use. | `gov` or `log` |
 | **`GEOCODE_DRIVER`** | `string` | The driver to use for geocoding addresses. | `stub`, `nominatim` or `google` |
+| **`GLOBAL_ADMIN_EMAIL`** | `string` | The email address used by the global admins team. | `[USER DETERMINED]` |
 | **`GOOGLE_API_KEY`** | `string` | The API key used for the Google Geocoding service. | `[USER DETERMINED]` |
-| **`LOG_CHANNEL`** | `string` | The channel used when writing messages to the log. | `errorlog` |
-| **`MAIL_DRIVER`** | `string` | The email driver. | `smtp` |
-| **`MAIL_HOST`** | `string` | The host of the email driver. | `[USER DETERMINED]` |
-| **`MAIL_PORT`** | `integer` | The port of the email driver. | `[USER DETERMINED]` |
-| **`MAIL_USERNAME`** | `string` | The username for the email driver. | `[USER DETERMINED]` |
-| **`MAIL_PASSWORD`** | `string` | The password for the email driver. | `[USER DETERMINED]` |
-| **`MAIL_ENCRYPTION`** | `string` | The encryption protocol for the email driver. | `[USER DETERMINED]` |
+| **`GOV_NOTIFY_API_KEY`** | `string` | The API key used for the GOV.UK Notify service. | `[USER DETERMINED]` |
+| **`LOG_CHANNEL`** | `string` | The channel used when writing messages to the log. | `single` or `errorlog` |
+| **`OTP_ENABLED`** | `boolean` | If the SMS one time password login should be enabled for all users. | `true` or `false` |
 | **`QUEUE_DRIVER`** | `string` | The queue driver. | `redis` |
-| **`REDIS_SCHEME`** | `string` | The scheme used to connect to the Redis server. | `tcp` or `tls` |
+| **`REDIS_CLUSTER`** | `boolean` | If the Redis service being used is in cluster mode. | `true` or `false` |
 | **`REDIS_HOST`** | `string` | The host of the Redis connection. | `[USER DETERMINED]` |
 | **`REDIS_PASSWORD`** | `string` | The password of the Redis connection. | `[USER DETERMINED]` |
 | **`REDIS_PORT`** | `integer` | The port of the Redis connection. | `[USER DETERMINED]` |
+| **`REDIS_SCHEME`** | `string` | The scheme used to connect to the Redis server. | `tcp` or `tls` |
+| **`SCOUT_ELASTIC_HOST`** | `string` | The URI for the Elasticsearch service (including protocol and port). | `[USER DETERMINED]` |
 | **`SCOUT_ELASTIC_DOCUMENT_REFRESH`** | `string` | Controls when updated documents appear in the search results. | `true`, `false`, `wait_for` or `null` |
 | **`SESSION_DRIVER`** | `string` | The session driver. | `redis` |
 | **`SESSION_LIFETIME`** | `integer` | The lifetime of a user's session. | `120` |
+| **`SMS_DRIVER`** | `string` | The SMS driver to use. | `gov` or `log` |
+| **`SQS_KEY`** | `string` | The AWS key ID for the IAM user with access to the queues. | `[USER DETERMINED]` |
+| **`SQS_PREFIX`** | `string` | The URI prefix for the queues. | `[USER DETERMINED]` |
+| **`SQS_QUEUE`** | `string` | The default queue name. | `default` |
+| **`SQS_REGION`** | `string` | The AWS region that the queues are in. | `[USER DETERMINED]` |
+| **`SQS_SECRET`** | `string` | The AWS access key for the IAM user with access to the queues. | `[USER DETERMINED]` |
