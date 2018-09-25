@@ -1,5 +1,5 @@
 # WIP
-**This page is still a work in progress.**
+**This page is a work in progress.**
 
 ## Preamble
 The Open Referral standard specifies a [Human Services Data Specification (HSDS)](https://openreferral.readthedocs.io/en/latest/hsds) which provides a schema for the data stored to conform to:
