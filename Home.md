@@ -49,7 +49,7 @@ This is a [Laravel 5.7](https://laravel.com/docs/5.7) application and as such, y
 - [Travis CI](https://travis-ci.com/RoyalBoroughKingston/ck-api)
 
 ## API Resources
-For more context, you can [view the full API docs/blueprint here](https://ck-api-staging.cloudapps.digital/docs). The pages below offer high level explanations of each resource with some technical details of how to use them.
+For more context, you can [view the full API docs/blueprint here](https://api.connectedkingston.uk/docs). The pages below offer high level explanations of each resource with some technical details of how to use them.
 
 - [[Audits]]
 - [[Collections]]
