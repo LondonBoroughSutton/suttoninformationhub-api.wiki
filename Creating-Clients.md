@@ -3,7 +3,11 @@ Currently the only OAuth 2.0 authentication method is password grant. Each app t
 To create a client from the command line, the following command should be used:
 
 ```bash
-php artisan passport:client --password --name="Name of Application"
+php artisan passport:client
+
+# 1) Leave user ID blank
+# 2) Enter the application name
+# 3) Enter the URI for the user to be redirected to (which will contain the access token)
 ```
 
-Upon doing so, the `client_id` and `client_secret` will be displayed. Store these in a safe place and do not expose them to the public.
+Upon doing so, the `client_id` and `client_secret` will be displayed. Store `client_secret` in a safe place and do not expose it to the public.
