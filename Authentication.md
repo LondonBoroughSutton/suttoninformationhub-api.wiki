@@ -1,50 +1,49 @@
 ## OAuth 2.0
-Authentication for the backend users is done through OAuth 2.0 - specifically using the password grant.
+Authentication for the backend users is done through OAuth 2.0 - specifically using the implicit grant.
 
-[Laravel Passport](https://laravel.com/docs/5.6/passport#password-grant-tokens) is used to implement this. 
+[Laravel Passport](https://laravel.com/docs/5.7/passport#implicit-grant-tokens) is used to implement this. 
 
 ### Token Lifetime
 | Token | Lifetime |
 | --- | --- |
-| **`access_token`** | 15 minutes |
-| **`refresh_token`** | 30 minutes |
+| **`access_token`** | 18 months |
 
-### Request Access Token
-```php
-$http = new GuzzleHttp\Client;
+### Steps to Obtain an Access Token
+1) Register your application as a client (this is a manual process and must be carried out by a developer upon request)
+2) Forward your user to the authorisation endpoint which will then redirect the user back to your applications endpoint with the access token: 
 
-$response = $http->post('http://your-app.com/oauth/token', [
-    'form_params' => [
-        'grant_type' => 'password',
-        'client_id' => 'client-id',
-        'client_secret' => 'client-secret',
-        'username' => 'first.last@example.com',
-        'password' => 'my-password',
-    ],
-]);
+```javascript
+const parameters = [
+  "client_id=1", // Change this to the client ID for your application
+  "redirect_uri=https%3A%2F%2Fexample.com", // Change this to the redirect URI you associated with your application when registering it
+  "response_type=token"
+];
+const query = parameters.join("&");
+window.location.href = `https://api.connectedkingston.uk/oauth/authorize?${query}`;
 ```
 
-### Refresh Access Token
-```php
-$http = new GuzzleHttp\Client;
+3) Setup logic on the `redirect_uri` route which parses the access token and stores it for use (the token is appended to a `#` and not as part of the query string):
 
-$response = $http->post('http://your-app.com/oauth/token', [
-    'form_params' => [
-        'grant_type' => 'refresh_token',
-        'refresh_token' => 'the-refresh-token',
-        'client_id' => 'client-id',
-        'client_secret' => 'client-secret',
-    ],
-]);
+```javascript
+// This working example will parse everything after the # and return the key/value pairs as an object
+function parseQueryString(url) {
+  let query = url.substring(url.indexOf("#") + 1);
+
+  let e,
+    a = /\+/g, // Regex for replacing addition symbol with a space
+    r = /([^&;=]+)=?([^&;]*)/g,
+    d = function(s) {
+      return decodeURIComponent(s.replace(a, " "));
+    },
+    q = query,
+    urlParams = {};
+
+  /* jshint ignore:start */
+  while ((e = r.exec(q))) {
+    urlParams[d(e[1])] = d(e[2]);
+  }
+  /* jshint ignore:end */
+
+  return urlParams;
+}
 ```
-
-## Login Proxy
-To keep the `client_secret` secure, it is encouraged to use a proxy server to handle the OAuth 2.0 authentication. The proxy should offer 2 endpoints:
-- `/auth/login`
-- `/auth/refresh-token`
-
-The first route should accept an `email` and `password` to request an `access_token` and `refresh_token` for the user.
-
-The second route should accept a `refresh_token` and in return give a new `access_token` and `refresh_token` to the user.
-
-The user should then be able to directly use the API until their `access_token` expires, at which point they can request a new one by refreshing it through the proxy.
