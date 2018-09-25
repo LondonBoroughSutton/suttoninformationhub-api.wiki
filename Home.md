@@ -27,7 +27,7 @@ This is a [Laravel 5.7](https://laravel.com/docs/5.7) application and as such, y
   - [[API Rate Limiting]]
   - [[ACL]]
 
-### Devops
+### DevOps
 - [[Branching and Release Strategy]]
 - [[Environment Variables]]
 - [[External Services]]
