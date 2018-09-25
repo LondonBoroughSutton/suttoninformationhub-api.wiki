@@ -1,5 +1,5 @@
 ## Preamble
-All the environment variables specified below must be present [one way or another](https://laravel.com/docs/5.6/configuration#environment-configuration). Laravel provides a `.env` file which will be used if present - this is currently only used for local development environments.
+All the environment variables specified below must be present [one way or another](https://laravel.com/docs/5.7/configuration#environment-configuration). Laravel provides a `.env` file which will be used if present - this is currently only used for local development environments.
 
 For both staging and production, environment variables are set directly on the server with no need for the `.env` file.
 
@@ -22,6 +22,11 @@ Once this command has been run, it is then that the `secrets.travis.yml` file is
 Cloud Foundry provides the credentials to services (e.g. Database, Redis, etc.) dynamically to each instance of the app. For this reason it is impossible to provide the credentials at the stage of deployment, instead the custom `Cloud Foundry Service Provider` checks if the provided `VCAP_SERVICES` environment variable is present (indicating that the app is running in a Cloud foundry instance), and then parses the JSON contained to retrieve the credentials.
 
 The corresponding Laravel config values are then set. Since the config is cached upon deployment, this process should only happen once - when the instance is first deployed.
+
+## AWS
+For AWS deployments, the `.env` file is stored as a plaintext secret on [AWS Secrets Manager](https://laravel.com/docs/5.7/configuration#environment-configuration). The EC2 instance is given a IAM role which grants it access to access the secret which allows a deployment script to download the secret and store it in a `.env` file at the project root.
+
+**This is the preferred method going forward. And the previous method mentioned above will be refactored to use this method.**
 
 ## Variables in Use
 For further information on the environment variables, consult the config files located in the `/config` directory. It is here that the environment variables are referenced.
