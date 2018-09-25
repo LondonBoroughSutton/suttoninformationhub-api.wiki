@@ -7,7 +7,7 @@ It also allows them to be referred to these services by other individuals or org
 
 Once a referral is made for the resident, it then lies with the service provider to respond to the referral, most likely by contacting the resident.
 
-This is a [Laravel 5.6](https://laravel.com/) application and as such, you are expected to have a good knowledge of the Laravel framework.
+This is a [Laravel 5.7](https://laravel.com/docs/5.7) application and as such, you are expected to have a good knowledge of the Laravel framework.
 
 ## Terminology
 - **CK** - Connected Kingston
