@@ -71,9 +71,3 @@ For more context, you can [view the full API docs/blueprint here](https://ck-api
   - [[Taxonomy: Organisations]]
 - [[Update Requests]]
 - [[Users]]
-
-## Examples
-- [[Login]]
-- [[Search By Query]]
-- [[Search By Category]]
-- [[Create a Service]]
