@@ -69,5 +69,6 @@ For more context, you can [view the full API docs/blueprint here](https://api.co
 - [[Taxonomies]]
   - [[Taxonomy: Categories]]
   - [[Taxonomy: Organisations]]
+- [[Thesaurus]]
 - [[Update Requests]]
 - [[Users]]
