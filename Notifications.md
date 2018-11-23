@@ -78,4 +78,11 @@ For notifications that support SMS, it will first check if the recipient has an 
 
 | Sent To | Email | SMS | Summary |
 | --- | :---: | :---: | --- |
-| Updated User | ✅| ❌ | Advises them that their roles have been updated (only if the roles have been updated).
+| Updated User | ✅| ❌ | Advises them that their roles have been updated (only if the roles have been updated). |
+
+
+### Service Created
+
+| Sent To | Email | SMS | Summary |
+| --- | :---: | :---: | --- |
+| Global Admin Team | ✅| ❌ | Only sent when the service was created by an organisation admin. Prompts the global admin team to review the service. |
