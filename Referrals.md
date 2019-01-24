@@ -6,3 +6,6 @@ Once a referral has been made, it cannot be modified in any way. Instead only a 
 
 ## Permissions
 Referrals are tied to a specific service and as such, only a `Service Worker` at that service can view and manage the referral.
+
+## Auto deletion
+Referrals are scheduled to be automatically deleted after 6 months.
