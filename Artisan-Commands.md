@@ -10,3 +10,6 @@ All custom commands are prefixed with `ck:<command-name>` which stands for `Conn
 | `ck:run-scheduler` | ❌ | Starts an infinite loop to run the `schedule:run` command every minute. (Needed for PaaS architecture) |
 | `ck:send-notifications-for-unactioned-referrals` | ✅ Daily at 09:00 | Retrieves notifications that haven't been actioned within the last 8 working days (the number can be overridden), and sends notifications to the services to action them. |
 | `ck:set-cf-secrets` | ❌ | Parses a Cloud Foundry secrets file and replaces placeholder variables with variables from the current environment. |
+| `ck:auto-delete-referrals` | ✅ Daily at 00:00 | Deletes all referrals which are due for deletion. |
+| `ck:auto-delete-audits` | ✅ Daily at 00:00 | Deletes all audits which are due for deletion. |
+| `ck:auto-delete-page-feedbacks` | ✅ Daily at 00:00 | Deletes all page feedbacks which are due for deletion. |
