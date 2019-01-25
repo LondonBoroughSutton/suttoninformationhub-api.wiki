@@ -33,3 +33,11 @@ The `validateUpdateRequest()` and `applyUpdateRequest()` methods must therefore 
 
 ### Deleting Images
 Deleting images will also create an update request. This will simply request to update the image's `file_id` field to `null` (as well as delete the image from disk).
+
+## Partial Fields
+When the user submits an update request, client-side logic should only submit the changed fields. Once the API receives this, it will check if any pending update requests for the same resource have been submitted with the same fields. If they have, then those fields will be removed from the older pending update requests.
+
+For arrays (e.g. service useful info's), the request has been designed to assume if you provide an array, it is to replace the exiting. So individual elements won't be removed, but instead the entire array.
+
+### Empty Data Deletion
+Once the partial fields have been removed, the system checks all the pending update requests for any which may now contain an empty `data` object, and deletes them.
