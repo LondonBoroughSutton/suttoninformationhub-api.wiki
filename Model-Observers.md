@@ -91,8 +91,10 @@ Below are the observers for the models along with what their purposes are.
 | | Delete the child `children` records. |
 | `deleted` | Update the order for all other taxonomies with the same parent. |
 
-## Update Request
+## UpdateRequest
 | Event | Action |
 | --- | --- |
 | `created` | Send a notification to the submitter, confirming their submission. |
 | | Send a notification to the Global Admins, notifying them of the new update request. |
+| | Remove same fields for other pending update requests. |
+| | Delete update requests with an empty `data` object. |
