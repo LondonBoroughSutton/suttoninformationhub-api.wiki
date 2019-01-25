@@ -18,7 +18,7 @@ The `hotfix` branch is intended for urgent bugs that must be fixed and deployed 
 2. Developer branches off of `develop` with a new branch called `feature/my-new-feature`
 3. Developer works on task, and once complete, creates a PR to merge `feature/my-new-feature` back into `develop`
 4. CI build is automatically triggered for the PR
-5. If the build passes, an admin must manually approve and merge the PR, then delete the `feature/my-new-feature` branch
+5. If the build passes, an admin must manually approve and merge the PR (using squash commits), then delete the `feature/my-new-feature` branch
 6. Once merged into `develop` another CI build is automatically triggered for the new commits on the `develop` branch
 7. If the build passes (which is should do at this point), the `develop` branch is automatically deployed onto the **staging** server
 8. QA can then be carried out on the **staging** server
@@ -29,14 +29,10 @@ The `hotfix` branch is intended for urgent bugs that must be fixed and deployed 
 ### Hotfix Example
 1. Developer is given a hotfix to work on called `Urgent Bug Name`
 2. Developer branches off of `master` with a new branch called `hotfix/urgent-bug-name`
-3. Developer works on hotfix, and once complete, creates a PR to merge `hotfix/urgent-bug-name` back into `master`
-4. CI build is automatically triggered for the PR
-5. If the build passes, an admin must manually approve and merge the PR, then delete the `hotfix/urgent-bug-name` branch
-6. Once merged into `master` another CI build is automatically triggered for the new commits on the `master` branch
-7. If the build passes (which is should do at this point), the `master` branch is automatically deployed onto the **production** server
-8. The admin must then manually update the `develop` branch with the new commits on `master`
-9. This causes another CI build to automatically trigger for the new commits on `develop`
-10. If the build passes (which is should do at this point), the `develop` branch is automatically deployed onto the **staging** server with the hotfix applied
+3. Developer works on hotfix, and once complete, manually merges back into `master`
+4. Develop also manually merges the hotfix branch into `develop`
+5. CI builds are started on both `master` and `develop` which upon success, will deploy to **staging** and **production**
+6. Develop must then delete the hotfix branch
 
 ## Continuous Delivery
 CD is handled by [Cloud Foundry](https://www.cloudfoundry.org/) which is provided by the [GOV.UK PaaS (Platform as a Service)](https://docs.cloud.service.gov.uk/#gov-uk-platform-as-a-service). Once a deployment is triggered, the app instances are destroyed and recreated with the new code.
