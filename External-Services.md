@@ -7,7 +7,7 @@ Any email service supported by Laravel can be used. If a custom driver is needed
 ## SMS
 Any SMS service supported by Laravel can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
 
-## Object Caching
+## Object caching
 Any object caching service supported by Laravel can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
 
 ## Queue
@@ -21,5 +21,10 @@ Following the principles of [The Twelve-Factor App](https://12factor.net/), the 
 
 For AWS implementations, the CloudWatch agent can be set up to proxy logs from the `/storage/logs/laravel.log` file to CloudWatch.
 
-## File Storage
+Application error logging uses [Bugsnag](https://www.bugsnag.com/).
+
+## File storage
 Any file storage service supported by Laravel can be used. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
+
+## Geocoding
+Geocoding only currently supports the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) driver. If a custom driver is needed, either issue a pull request or create an issue to request implementation.
