@@ -10,3 +10,14 @@ run,dash,escape,elope,flee,
 help,aid,assist,support,encourage,back
 people,persons,,,
 ```
+
+### Guidance on adding thesaurus entries
+- Guidance on adding thesaurus entries:
+- If you must use a multiple word synonym, it must appear on a row with only one other synonym. This other synonym can then appear later in the sheet with further synonyms. Example:
+
+| | A | B | C | D |
+| --- | --- | --- | --- | --- |
+| **1** | old people | elderly | | |
+| **2** | elderly | old | elders | pensioner |
+
+- The multi-word synonym must appear in column A, and it’s replacement in column B
