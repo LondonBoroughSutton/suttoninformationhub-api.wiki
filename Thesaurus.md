@@ -12,7 +12,7 @@ people,persons,,,
 ```
 
 ### Guidance on adding thesaurus entries
-- Guidance on adding thesaurus entries:
+- Synonyms should, if at all possible, be only singular words
 - If you must use a multiple word synonym, it must appear on a row with only one other synonym. This other synonym can then appear later in the sheet with further synonyms. Example:
 
 | | A | B | C | D |
