@@ -39,4 +39,4 @@ CD is handled by [Cloud Foundry](https://www.cloudfoundry.org/) which is provide
 
 On staging, this process is synchronous causing moments of downtime between deployments.
 
-On production, [Blue-Green deployment](https://docs.cloudfoundry.org/devguide/deploy-apps/blue-green.html) is used to provide a zero-downtime deployment. _(This is still to be implemented.)_
+On production, [AWS CodeDeploy](https://aws.amazon.com/codedeploy) is used with blue-green deployments to minimise the downtime.
