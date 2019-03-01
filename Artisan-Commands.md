@@ -12,6 +12,7 @@ All custom commands are prefixed with `ck:<command-name>` which stands for `Conn
 | `ck:create-user` | ❌ | Creates a new super admin. |
 | `ck:decrypt-oauth-keys` | ❌ | Decrypts the OAuth keys in the `/storage/app/oauth-keys` directory. (Needed for PaaS architecture) |
 | `ck:reindex-elasticsearch` | ❌ | Recreates and indexes the Elasticsearch indices. |
+| `ck:redis:clear` | ❌ | Flush the application redis cache. |
 | `ck:run-scheduler` | ❌ | Starts an infinite loop to run the `schedule:run` command every minute. (Needed for PaaS architecture) |
 | `ck:scout-import` | ❌ | A proxy command for `scout:import` which allows it to be pragmatically ran. |
 | `ck:send-notifications-for-unactioned-referrals` | ✅ Daily at 09:00 | Retrieves notifications that haven't been actioned within the last 8 working days (the number can be overridden), and sends notifications to the services to action them. |
