@@ -4,9 +4,9 @@ All custom commands are prefixed with `ck:<command-name>` which stands for `Conn
 ## Command List
 | Command | Scheduled | Description |
 | --- | :---: | --- |
-| `ck:auto-delete-referrals` | ✅ Daily at 00:00 | Deletes all referrals which are due for deletion. |
-| `ck:auto-delete-audits` | ✅ Daily at 00:00 | Deletes all audits which are due for deletion. |
-| `ck:auto-delete-page-feedbacks` | ✅ Daily at 00:00 | Deletes all page feedbacks which are due for deletion. |
+| `ck:auto-delete:referrals` | ✅ Daily at 00:00 | Deletes all referrals which are due for deletion. |
+| `ck:auto-delete:audits` | ✅ Daily at 00:00 | Deletes all audits which are due for deletion. |
+| `ck:auto-delete:page-feedbacks` | ✅ Daily at 00:00 | Deletes all page feedbacks which are due for deletion. |
 | `ck:batch-upload` | ❌ | **DEPRECATED** Uploads and processes the batch upload spreadsheet. |
 | `ck:create-oauth-client` | ❌ | Creates an OAuth 2.0 client for use with the implicit grant. |
 | `ck:create-user` | ❌ | Creates a new super admin. |
