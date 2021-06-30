@@ -1,7 +1,5 @@
-# Connected Kingston
-Connected Kingston is a scheme run by RBK to help residents take control of their own health by connecting them with services and events in their local area.
-
-The Connected Kingston Tool is an online website that allows residents to discover services and events in their area.
+# One Hounslow Connect
+One Hounslow Connect is an online platform that allows residents to discover services and events in their area. This platform is built from the [Connected Kingston](https://www.connectedkingston.uk/) codebase.
 
 It also allows them to be referred to these services by other individuals or organisations.
 
@@ -10,8 +8,8 @@ Once a referral is made for the resident, it then lies with the service provider
 This is a [Laravel 5.8](https://laravel.com/docs/5.8) application and as such, you are expected to have a good knowledge of the Laravel framework.
 
 ## Terminology
-- **CK** - Connected Kingston
-- **Client** - The person who has been referred to a service (most likely a resident of RBK)
+- **OHC** - One Hounslow Connect
+- **Client** - The person who has been referred to a service (most likely a resident)
 - **Referrer** - The person who refers a client to a service
 
 ## System Architecture
@@ -46,10 +44,10 @@ This is a [Laravel 5.8](https://laravel.com/docs/5.8) application and as such, y
 - [Open Eligibility](https://about.auntbertha.com/openeligibility)
 - [Open Referral](https://openreferral.readthedocs.io/en/latest/)
 - [Cloud Foundry](https://www.cloudfoundry.org/)
-- [Travis CI](https://travis-ci.com/RoyalBoroughKingston/ck-api)
+- [Travis CI](https://travis-ci.com/github/One-Hounslow-Connect/api)
 
 ## API Resources
-For more context, you can [view the full API docs/blueprint here](https://api.connectedkingston.uk/docs). The pages below offer high level explanations of each resource with some technical details of how to use them.
+For more context, you can [view the full API docs/blueprint here](https://api.onehounslowconnect.london/docs). The pages below offer high level explanations of each resource with some technical details of how to use them.
 
 - [[Audits]]
 - [[Collections]]
