@@ -2,7 +2,7 @@ Following is a summary of all the tables that the application has, along with a 
 
 **N.B. Tables created by Laravel (e.g. `migrations`) have been omitted.**
 
-The latest version of the ERD can be [viewed here](https://github.com/RoyalBoroughKingston/ck-api/files/2317941/Untitled.pdf).
+The latest version of the ERD can be [viewed here](https://github.com/One-Hounslow-Connect/api/blob/master/database/diagrams/ERD.mwb).
 
 | Table | Description |
 | --- | --- |
